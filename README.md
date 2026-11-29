@@ -1,19 +1,32 @@
+<div align="center">
+
 # 🍛 Cardápio — Marmitas da Cidade
 
-Página web simples criada para apresentar um cardápio de marmitaria de forma organizada e fácil de consultar.
+**Uma página web para apresentar opções de refeições**
 
-## 📌 Sobre o projeto
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 
-O projeto apresenta opções de marmitas, uma breve descrição dos pratos e seus preços. A proposta é praticar a construção de uma página web estática e a organização visual de informações de um pequeno negócio.
+</div>
 
-Os nomes, descrições e valores exibidos no exemplo são demonstrativos e devem ser confirmados antes de qualquer uso comercial.
+---
+
+## 🍽️ Sobre o projeto
+
+Página web estática criada para apresentar um cardápio de marmitaria de maneira organizada e fácil de consultar.
+
+O projeto exibe opções de marmitas, descrições e preços. A proposta é praticar a construção de interfaces e a organização visual de informações de um pequeno negócio.
+
+> **Aviso:** nomes, descrições e valores são demonstrativos. Devem ser confirmados antes de qualquer utilização comercial.
 
 ## 🛠️ Tecnologias utilizadas
 
-- **HTML5:** estrutura do conteúdo e dos itens do cardápio.
-- **CSS3:** estilos, cores, espaçamento e apresentação dos cartões.
+| Tecnologia | Utilização |
+|---|---|
+| HTML5 | Estrutura e conteúdo do cardápio |
+| CSS3 | Cores, espaçamentos e apresentação visual |
 
-## 📁 Estrutura do projeto
+## 📁 Estrutura
 
 ```text
 site_marmitaria_mineira/
@@ -26,26 +39,27 @@ site_marmitaria_mineira/
 
 1. Clone ou baixe este repositório.
 2. Abra a pasta do projeto.
-3. Abra o arquivo `index.html` em um navegador.
+3. Abra o arquivo `index.html` no navegador.
 
-O arquivo HTML utiliza a folha de estilos `index.css`.
+O HTML utiliza a folha de estilos `index.css`.
 
-## 🎯 Objetivos de aprendizagem
+## 🎯 O que pratiquei
 
-- Praticar a estruturação de conteúdo com HTML.
-- Aplicar estilos com CSS.
-- Organizar informações em uma página web.
-- Desenvolver uma apresentação simples para um cardápio.
+- Estruturação de conteúdo com HTML.
+- Estilização com CSS.
+- Organização de informações em uma página.
+- Construção de uma apresentação para um pequeno negócio.
 
-## 🔧 Possíveis melhorias
+## 🌱 Próximas melhorias
 
-- Adicionar novas opções e categorias ao cardápio.
-- Melhorar a experiência em telas menores.
-- Incluir informações de contato e pedido, caso o projeto evolua para uso real.
+- Criar categorias para os pratos.
+- Aprimorar a experiência em celulares.
+- Adicionar informações de contato e pedido, se o projeto evoluir para uso real.
+
+## 📌 Status
+
+<img src="https://img.shields.io/badge/Status-Projeto%20de%20estudo-blue?style=flat-square" />
 
 ## 👨‍💻 Autor
 
-**Isaac Oliveira Pizo**  
-Estudante do Ensino Médio e do curso técnico em Desenvolvimento de Sistemas.
-
-*Projeto de estudo para praticar desenvolvimento web.*
+**Isaac Oliveira Pizo** · Estudante de Desenvolvimento de Sistemas
