@@ -3,34 +3,111 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cardápio - Marmitas da Cidade</title>
-    <link rel="stylesheet" href="index.css">
+    <meta name="description" content="Marmitas da Cidade: comida caseira preparada com carinho. Confira nosso cardápio.">
+    <title>Marmitas da Cidade | Comida caseira</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./index.css">
 </head>
 <body>
+    <header class="topo">
+        <nav class="navegacao" aria-label="Navegação principal">
+            <a class="marca" href="#inicio">
+                <span class="marca-simbolo">MC</span>
+                <span>Marmitas da Cidade</span>
+            </a>
+            <button class="menu" type="button" aria-label="Abrir menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <div class="links">
+                <a href="#cardapio">Cardápio</a>
+                <a href="#sobre">Sobre</a>
+                <a class="botao-pequeno" href="#pedido">Fazer pedido</a>
+            </div>
+        </nav>
+    </header>
 
-    <h1>🍛 Cardápio</h1>
+    <main id="inicio">
+        <section class="apresentacao">
+            <div class="apresentacao-conteudo">
+                <div class="apresentacao-texto">
+                    <span class="selo">Comida caseira • Sabor de verdade</span>
+                    <h1>Uma refeição especial em cada marmita.</h1>
+                    <p>Comida saborosa, preparada com carinho e aquele gostinho de casa. Escolha sua opção favorita no nosso cardápio.</p>
+                    <div class="acoes">
+                        <a class="botao" href="#cardapio">Conhecer o cardápio</a>
+                        <a class="link-cardapio" href="#pedido">Como pedir</a>
+                    </div>
+                </div>
+                <div class="apresentacao-imagem" role="img" aria-label="Refeição caseira bem servida">
+                    <div class="cartao-imagem">
+                        <strong>Feito com carinho</strong>
+                        <span>comida de verdade</span>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-    <div class="cardapio">
+        <section class="informacoes" id="sobre" aria-label="Diferenciais">
+            <div><strong>Comida caseira</strong><span>Receitas com sabor de casa</span></div>
+            <div><strong>Opções variadas</strong><span>Uma escolha para cada vontade</span></div>
+            <div><strong>Preço acessível</strong><span>Refeições que valem a pena</span></div>
+        </section>
 
-        <div class="item">
-            <h2>Marmita Tradicional</h2>
-            <p>Arroz, feijão, bife, batata frita e salada.</p>
-            <span>R$ 25,00</span>
-        </div>
+        <section class="cardapio" id="cardapio">
+            <div class="titulo-secao">
+                <span>Escolha sua refeição</span>
+                <h2>Nosso cardápio</h2>
+                <p>Confira as opções disponíveis e escolha a sua favorita.</p>
+            </div>
+            <div class="itens-cardapio">
+                <article class="item">
+                    <div class="item-imagem tradicional" role="img" aria-label="Marmita tradicional"></div>
+                    <div class="item-conteudo">
+                        <span class="categoria">Clássica da casa</span>
+                        <h3>Marmita Tradicional</h3>
+                        <p>Arroz, feijão, bife, batata frita e salada.</p>
+                        <strong>R$ 25,00</strong>
+                    </div>
+                </article>
+                <article class="item">
+                    <div class="item-imagem frango" role="img" aria-label="Frango grelhado com acompanhamentos"></div>
+                    <div class="item-conteudo">
+                        <span class="categoria">Leve e saborosa</span>
+                        <h3>Frango Grelhado</h3>
+                        <p>Arroz, feijão, frango grelhado e legumes.</p>
+                        <strong>R$ 23,00</strong>
+                    </div>
+                </article>
+                <article class="item">
+                    <div class="item-imagem feijoada" role="img" aria-label="Feijoada com acompanhamentos"></div>
+                    <div class="item-conteudo">
+                        <span class="categoria">Sabor brasileiro</span>
+                        <h3>Feijoada</h3>
+                        <p>Feijão preto, arroz, couve, farofa e laranja.</p>
+                        <strong>R$ 30,00</strong>
+                    </div>
+                </article>
+            </div>
+        </section>
 
-        <div class="item">
-            <h2>Frango Grelhado</h2>
-            <p>Arroz, feijão, frango grelhado e legumes.</p>
-            <span>R$ 23,00</span>
-        </div>
+        <section class="pedido" id="pedido">
+            <div>
+                <span class="selo-claro">Sua próxima refeição</span>
+                <h2>Bateu a fome? Faça seu pedido!</h2>
+                <p>Entre em contato para consultar a disponibilidade e combinar seu pedido.</p>
+            </div>
+            <button id="fazer-pedido" type="button">Quero pedir</button>
+            <p class="mensagem-pedido" id="mensagem-pedido" hidden>Para finalizar, entre em contato com a equipe e confirme seu pedido.</p>
+        </section>
+    </main>
 
-        <div class="item">
-            <h2>Feijoada</h2>
-            <p>Feijão preto, arroz, couve, farofa e laranja.</p>
-            <span>R$ 30,00</span>
-        </div>
+    <footer>
+        <a class="marca-rodape" href="#inicio">Marmitas da Cidade</a>
+        <p>Comida caseira preparada com carinho.</p>
+    </footer>
 
-    </div>
-
+    <script src="./index.js"></script>
 </body>
 </html>
